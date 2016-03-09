@@ -17,5 +17,6 @@ Pina-Chama organization for soldiers in Gush Etzion.
 
 **organization contact** - Ruti Gillis.
 
-
+## Team Communication
+face to face meeting and [gitter channel](https://gitter.im/alonaya/Pina-Chama) 
 

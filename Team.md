@@ -9,7 +9,7 @@
 ## Team Diversity 
 We are 3 women and 1 man.  
 **Hila** (24) lives in Jerusalem, raised by single-parent and has programming experience from military service (female).  
-**Alona** (24) lives in Mevasseret-Zion, accomplished additional courses from an advanced year(female).  
+**Alona** (24) lives in Mevasseret-Zion, accomplished additional courses from an advanced year (female).  
 **Tom** (25) lives in Geva-Binyamin (male).  
 **Moran** (29) religious and lives in Maale-Michmash, grew up in the United States (female).  
 

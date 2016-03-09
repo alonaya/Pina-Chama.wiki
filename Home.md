@@ -1,1 +1,1 @@
-Welcome to the Pina-Chama wiki!
+# Welcome to the Pina-Chama wiki!

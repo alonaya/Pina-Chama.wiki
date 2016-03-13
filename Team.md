@@ -16,9 +16,10 @@ We are 3 women and 1 man.
 ## Client
 'Pina-Chama' - Non-profit organization for soldiers in Gush Etzion.
 
-**organization contact** - Ruti Gillis.
+**organization contact** - Ruti Gillis.  
+[Organization facebook page](https://www.facebook.com/pinahama2015)
 
-## Interested party
+## Stakeholders
 managers, volunteers and soldiers. 
 
 ## Team Value
@@ -39,4 +40,3 @@ We wish to learn from one another and promote each other professionally and soci
 
 ## Team Communication
 face to face meetings, [gitter channel](https://gitter.im/alonaya/Pina-Chama), whatsapp, phone, mail and skype.
-

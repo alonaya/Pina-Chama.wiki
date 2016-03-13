@@ -18,6 +18,9 @@ We are 3 women and 1 man.
 
 **organization contact** - Ruti Gillis.
 
+## Interested party
+managers, volunteers and soldiers. 
+
 ## Team Value
 What is most important to us?
 - Trust within the group. We count on each other.
@@ -35,5 +38,5 @@ It is our goal to work professionally, to trust one another and to cooperate in 
 We wish to learn from one another and promote each other professionally and socially.
 
 ## Team Communication
-face to face meetings and [gitter channel](https://gitter.im/alonaya/Pina-Chama) 
+face to face meetings, [gitter channel](https://gitter.im/alonaya/Pina-Chama), whatsapp, phone, mail and skype.
 

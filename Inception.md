@@ -11,6 +11,9 @@ for the product sharing we use [GitHub](https://github.com)
 ## Development Enviroment
 develops with javasctipt, html, css.
 
+## Coding Conventions
+Following [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
+
 ## Risk Management
 |     | Risk           | Severity  | Response                                    |
 | --- |:---------------| :-------- |:--------------------------------------------|

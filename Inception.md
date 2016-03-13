@@ -2,6 +2,11 @@
 ## Process
 We use hybrid waterfall and Scrum processes.
 
+## Initial Features List
+- User Interface simple and easy to use.
+- User login for volunteers and managers.
+- Real time messaging.
+
 ## Initial Planing
 |     | Task | Estimated time |
 | --- |:---------------| :-------- |

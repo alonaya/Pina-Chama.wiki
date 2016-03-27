@@ -25,10 +25,10 @@ Please visit our wiki for furthur project info:
 [![Moran](https://avatars2.githubusercontent.com/u/17547605?v=3&s=80)](https://github.com/moranas)
 
 ### Project Documents
-- [Project Idea](../../raw/master/docs/idea.pdf) ([Presentation](../../raw/master/docs/presentation.pptx))
-- [Project Inception](../../wiki/inception)
+- [Project Idea](../raw/master/docs/idea.pdf) ([Presentation](../raw/master/docs/presentation.pptx))
+- [Project Inception](../wiki/inception)
 - [Organization facebook page](https://www.facebook.com/pinahama2015)
-- [Software Requirements Specification](../../raw/master/docs/SRS.docx)
+- [Software Requirements Specification](../raw/master/docs/SRS.docx)
 - [Software Design Specification](sds)
 
 ### Iteration Pages

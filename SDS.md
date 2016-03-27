@@ -83,9 +83,10 @@ All four classes inheriting from the 'User' use the guestbook, each one accordin
 
 * There may be changes / additions.
 
-![Class Diagrams pic](https://github.com/alonaya/Pina-Chama/raw/master/docs/CRC.png)
-
-![Class Diagrams pic](https://github.com/alonaya/Pina-Chama/raw/master/docs/class%20diagram.png)
+####Class Diagram:
+![Class Diagrams](https://github.com/alonaya/Pina-Chama/raw/master/docs/class diagram.png)
+####CRC:
+![CRC](https://github.com/alonaya/Pina-Chama/raw/master/docs/CRC.png)
 
 ##Behaviour : Sequence Diagrams
 ####1 - Publishing a new message:

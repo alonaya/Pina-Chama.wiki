@@ -5,8 +5,58 @@ ________________________________________________________________________________
 
 ##Introduction Document Goals
 
-##Main Product Features & Capabilities
+This document specifies the formats in which we manage the system architecture.
+The purpose of this document is to organize the system diagrams, working on the charts assists in planning the various system components, interfaces and relations between them.
+Distribution departments – building the relations between the departments as simple as possible.
+Connections between the different layers - database, logic, users, GUI interface. 
+ 
+####The main objectives: 
+- Preparation for clear implementation code.
+- Assistance in division of implementation tasks between the team members.
+- Assistance in analysis of the designs' correctness. 
+- Avoid coding cumbersome.
+- Planning the system behavior to be organized and efficient. 
+- Emphasis on developments advised to be of thought preceding the implementation. 
 
+
+####Diagrams included in this document:
+
+**1. Deployment Diagram:**
+
+The diagram describes the connection between the hardware components and software components.
+
+**2. CRC Cards & Class/Object Diagrams:**
+
+Class diagrams are static diagrams describing the systems' structure by presenting its classes, their features and the relations between the classes. The diagrams' two main purposes: general conceptual modelling of the systematics of the application, and translating the models into programming code for detailed modelling.
+
+**3. Sequence Diagrams:**
+
+The sequence diagram uses UML to describe the way the system makes a process. 
+Sequence diagrams intend to describe a process and explain how the system and its components perform this process. 
+
+
+####In addition, the document consists of:
+
+- Data retention - how to save the data and the type of files the system will keep. 
+- Non-functional requirements – we will explain how the design meets the requirements.
+- Risk management – we will present a table reviewing the risks that may arise during the project. We will discuss the severity of the risks' impact on the project, the probability that the risk will occur, and describe the steps we will take in lowering the risk and dealing with the risk should it occur.
+- Product documentation - documentation is scheduled to be delivered with the system and contains user manual.
+
+##Main Product Features & Capabilities
+| |Primary capability|Degree of risk if not done|Brief description|
+|:---:|:---:|:---:|:---|
+|1|Login|medium|Managers, volunteers, bakers and visitors are able to login – each according to his/her kind. The user type is important - each type has different options.|
+|2|Logout|low|Managers and donors are able to logout.|
+|3|Registration|high|Every user needs to register. Managers will have to put in a key number in order to be recognized.  Donors must enter their personal information to be inserted into DB.|
+|4|Donor database|high|The managers are able to view the donors DB and keep in touch with them.|
+|5|Inventory update|low|Managers, volunteers and bakers are able to update inventory (lack of equipment etc.)|
+|6|View volunteer and bakers shifts|medium|Managers, volunteers and bakers will be able to view the donors shift arrangement (who's shift it is and when, who should bake a cake and when etc.)|
+|7|Request shift|low|Volunteers and bakers will be able to view the needs of the system and request a shift according to that.|
+|8|Visitors' book|medium|Managers and donors will be able to view the visitors' book – nice things written about the organization, the visitors will be able to add their own experiences and good words.|
+|9|Send and view messages|high|Managers will be able to post messages on site for the different type of donors. The donors will be able to view the messages.|
+|10|Send email|low|Managers will be to email the donors directly from the site.|
+|11|guidebook|medium|Volunteers will have manuals for the machines and the bakers will have different kind of guidance and instructions.|
+|12|Update personal information|low|All registered to the site will be able to update their personal information. In addition, they will be able to indicate active\inactive.|
 ##Related Documentation
 
 - [Risk Management]()
@@ -56,5 +106,3 @@ The diagram expresses the system's structure by presenting its classes, their fe
 ##Persistence
 
 ##Non-functional Requirements
-
-##Initial Test Plan (optional)

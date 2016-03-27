@@ -20,6 +20,7 @@ We use hybrid waterfall and Scrum processes.
 | 8 |Improvement, tests and repairs|1 weeks|
 
 ## Risk Management
+######_1-high, 2-medium, 3-low_
 |       |Risk|Severity of the impact on the project|Likelihood the risk will occur|Measures to be taken for lowering the risk|Dealing with the risk if it occurs|
 | :---: |:---|:---:|:---:|:---|:---|
 |1|Lack of cooperation on the Donors' side|1|2|Build an attractive system, interesting and inviting so that donors would want to cooperate.|Invite donors to register, explain to them the importance of the site and the site's contribution to them. The site is intended to help them and assist them in organizing their time.|

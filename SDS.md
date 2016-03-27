@@ -1,6 +1,6 @@
 #SDS - Software Design Specification
 _________________________________________________________________________________________________
-###[SDS](../../raw/master/docs/SRS.docx) - in hebrew
+###[SDS](../raw/master/docs/SRS.docx) - in hebrew
 _________________________________________________________________________________________________
 
 ##Introduction Document Goals

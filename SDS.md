@@ -110,7 +110,7 @@ All four classes inheriting from the 'User' use the guestbook, each one accordin
 
 ##Persistence
 Below is a diagram detailing the method of data retention and the connections between the tables:
-![Persistence Diagram](https://github.com/alonaya/Pina-Chama/raw/master/docs/Persistence%20Diagram.png)
+![Persistence Diagram](https://github.com/alonaya/Pina-Chama/raw/master/docs/Persistence.png)
 
 ##Non-functional Requirements
 1. Sending email to Managers and Donors – out of our control – depends on the service providing the email service (Google, Walla etc.)  

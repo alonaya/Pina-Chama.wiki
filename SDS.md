@@ -110,5 +110,13 @@ All four classes inheriting from the 'User' use the guestbook, each one accordin
 7.	The missing product is added successfully to the database.
 
 ##Persistence
+Below is a diagram detailing the method of data retention and the connections between the tables:
+![Persistence Diagram](https://github.com/alonaya/Pina-Chama/raw/master/docs/Persistence%20Diagram.png)
 
 ##Non-functional Requirements
+1. Sending email to Managers and Donors – out of our control – depends on the service providing the email service (Google, Walla etc.)  
+2. Windows Azure – cloud storage for the project.  
+3. Google API - user authentication through Google.  
+4. Performance - simple user interface with high performance.  
+5. Backup - secure the database in case of lost data.  
+6. Extensibility - adding features and customization depending on customer's feedback.

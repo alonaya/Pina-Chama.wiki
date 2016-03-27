@@ -75,7 +75,13 @@ The application will consist of a user interface, logic class, connection to DB 
 ##CRC Cards & Class Diagrams
 This diagram shows the CRC cards presenting the main classes that will be on site.
 The content of the cards shows the class's area of responsibility.
-The diagram expresses the system's structure by presenting its classes, their features and relations between the classes. 
+
+The diagram expresses the system's structure by presenting its classes, their features and relations between the classes.
+
+According to the diagram, you can see there are four classes that inherit from the user.
+Classes: Bakers, Volunteers, Managers implement the classes - Donors Arrangements, Manual. Each class implements different methods according to its needs and capabilities.
+All four classes inheriting from the 'User' use the guestbook, each one according to its authorization. Guests have authorization to use all methods of the class. Rest of the classes are only able to view. 
+
 * There may be changes / additions.
 
 ![Class Diagrams pic](https://github.com/alonaya/Pina-Chama/raw/master/docs/CRC.png)

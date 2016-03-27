@@ -59,9 +59,8 @@ Sequence diagrams intend to describe a process and explain how the system and it
 |12|Update personal information|low|All registered to the site will be able to update their personal information. In addition, they will be able to indicate active\inactive.|
 ##Related Documentation
 
-- [Risk Management]()
-- [user manual]()
-- [SDS Review Summary]()
+- [Risk Management](https://github.com/alonaya/Pina-Chama/wiki/Inception#risk-management)
+- [user manual](https://github.com/alonaya/Pina-Chama/wiki/User-Manual)
 
 ##UML Modeling
 

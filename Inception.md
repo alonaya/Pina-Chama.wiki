@@ -20,15 +20,16 @@ We use hybrid waterfall and Scrum processes.
 | 8 |Improvement, tests and repairs|1 weeks|
 
 ## Risk Management
-|       | Risk                                                                              | Severity  | Response                                                                        |
-| :---: |:----------------------------------------------------------------------------------| :-------- |:--------------------------------------------------------------------------------|
-| 1     | Lack of cooperation from the volunteers side.                                     |    High   | We will construct a simple and comfortable UI that fits everyone's needs. The UI  will be designed particularly attractive, therefore the volunteers will have no reason to avoid using the application and won't be complicated with it.                   |
-| 2     | Volunteers and those responsible are unable to understand the system interface.   |    High	| After Initial preparation of the product, providing the user interface will be accompanied by a detailed explanation of the nature of its use and efficiency.  |
-| 3     | Unable to finish  the project in time.                                            |    High   | In order to meet the schedule we will set goals and meeting. Meeting will take place every week and will include all team members, this way we can follow the progress of the product.|
-| 4     | Project is Incompatible to the client's requirements.                             |    Low    | We will carry out our first meeting to determine the client's requirements.    |
-| 5     | Client changes  the requirements during the product development.                  |    Low    | We will plan periodic meetings to insure there are no changes of requirements.    |
-| 6     | Teams lack of experience in new programming languages \ libraries and API.        |    Medium | In order for all team members to succeed writing code in the required programming language we will help each other, search the network, use free online courses etc.     |
-
+|       |Risk|Severity of the impact on the project|Likelihood the risk will occur|Measures to be taken for lowering the risk|Dealing with the risk if it occurs|
+| :---: |:---|:---:|:---:|:---|:---|
+|1|Lack of cooperation on the Donors' side|1|2|Build an attractive system, interesting and inviting so that donors would want to cooperate.|Invite donors to register, explain to them the importance of the site and the site's contribution to them. The site is intended to help them and assist them in organizing their time.|
+|2|Managers and donors don't understand the system|1|3|Build the system in a simple, convenient and clear way for everyone, especially older people, so they can use and understand the system easily.|We will try to find out what is hard to understand and incomprehensible in the system and how to implement it in a simpler and clearer way. We will explain in detail and simply all the possibilities of the system.|
+|3|Failure to comply with schedule|1|2|We will plan the schedule beforehand, allowing for slight delays. Divide the tasks correctly between team members. We will focus on the important things and leave the less significant for later.|If a staff member has problems finishing a task assigned to him, the other team members will assist him.We will re-evaluate the project requirements, and if we are unable to manage them all, we can give up the least important ones.|
+|4|Customer's requirements not properly understood|1|3|Throughout the project, we will stay in touch with the customer and make sure it is exactly what he wants, display a prototype. We will make sure we understand all the requirements correctly.|We will explain to the customer that we stayed in touch with him throughout the project, and did our best to meet his requirements. We will try to convince him the product we created can be of use and assist him in the best way.|
+|5|Customer will change the requirements|3|3|After checking the customer's requirements, we will explain that there probably will not be much room for changes, in light of the fact that our time is short and the work is plentiful.|In case of meaningful changes, we are unable to do, we will explain to the customer that we implemented the project correctly as originally agreed, and since our time is short, we are unfortunately unable to meet the new demands.|
+|6|Our lack of experience|2|2|We will work with the tools we received in lectures and practice. We shall also utilize Google-Search and assist each other.|Consult with officials who understand better, seek assistance of lecturers and search Google.Divide the tasks according to the abilities of each team member.|
+|7|Security breach|2|2|Use services of data protection.|Note that the use of this website is the responsibility of the users.|
+|8|Slow retrieval of data from the database|3|2|Using Mongo DB. A stable system will be taught in the course.|Seek for a better DB.|
 # Development
 ## Tools
 Mean Stack:

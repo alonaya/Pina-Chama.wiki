@@ -29,7 +29,7 @@ Please visit our wiki for furthur project info:
 - [Project Inception](../../wiki/inception)
 - [Organization facebook page](https://www.facebook.com/pinahama2015)
 - [Software Requirements Specification](../../raw/master/docs/SRS.docx)
-- [Software Design Specification](../../wiki/sds)
+- [Software Design Specification](../sds)
 
 ### Iteration Pages
 - [Iteration 0 - ZFR](../../wiki/iter0-zfr)

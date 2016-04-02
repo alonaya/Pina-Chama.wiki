@@ -32,8 +32,8 @@ Please visit our wiki for furthur project info:
 - [Software Design Specification](sds)
 
 ### Iteration Pages
-- [Iteration 0 - ZFR](../../wiki/ZFR-(Iteration0))
-- [Iteration 1 - MVP](../../wiki/MVP-(Iteration1))
-- [Iteration 2 - MLS](../../wiki/MLS-(Iteration2))
-- [Iteration 3 - GRMP](../../wiki/GRMP-(Iteration3))
-- [Iteration 4 - GVBS](../../wiki/GVBS-(Iteration4))
+- [Iteration 0 - ZFR](../wiki/ZFR-(Iteration0))
+- [Iteration 1 - MVP](../wiki/MVP-(Iteration1))
+- [Iteration 2 - MLS](../wiki/MLS-(Iteration2))
+- [Iteration 3 - GRMP](../wiki/GRMP-(Iteration3))
+- [Iteration 4 - GVBS](../wiki/GVBS-(Iteration4))

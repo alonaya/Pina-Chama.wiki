@@ -1,0 +1,1 @@
+ Guest book, shift & bake Requests, Mail sending, and edit Personal information

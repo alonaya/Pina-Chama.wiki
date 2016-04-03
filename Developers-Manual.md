@@ -1,4 +1,7 @@
 #Developers Manual
+_________________________________________________________________________________________________
+###[Developers Manual](../raw/master/docs/Developers Manual.docx) - in hebrew
+_________________________________________________________________________________________________
 ####How to get the code:
 The [Source Code](https://github.com/alonaya/Pina-Chama/tree/master/Pina-Chama) 
 is available in the directory code.

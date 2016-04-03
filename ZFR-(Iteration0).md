@@ -8,7 +8,8 @@ ZFR focus on organize the management and infrastructure aspects without product 
 - Iteration3 - GRMP (Guest book, shift & bake Requests, Mail sending, and edit Personal information)
 - Iteration4 - GVBS (Guides and Volunteers & Bakers Shifts)  
 
-## [_Issues Board_](https://huboard.com/alonaya/Pina-Chama/#/milestones)
+### [_Planning Iteration1 - MVP_](https://github.com/alonaya/Pina-Chama/wiki/MVP-(Iteration1))
+### [_Issues Board_](https://huboard.com/alonaya/Pina-Chama/#/milestones)
 ## Product Backlog
 We estimated the time for each task by days (according to our assessment, there might be changes).  
 We divided the tasks into 1-4 iterations, and each iteration according to priorities.  
@@ -34,9 +35,10 @@ We divided the tasks into 1-4 iterations, and each iteration according to priori
 |17|View baker shift arrangement|4|4|4|easy|
 
 ### [_for more detailed product backlog in Hebrew_](https://github.com/alonaya/Pina-Chama/raw/master/docs/ZFR-Backlog.docx)
-
+##Version Control
+[_Source Code_](https://github.com/alonaya/Pina-Chama)
 ##Product Documentation
 [_User Manual_](../wiki/user-manual)  
-[_Developer Guide_](../wiki/Developers-Manual) 
+[_Developer Guide_](../wiki/Developers-Manual)
 ##Prototype
 [_Current Prototype Version_](http://pina-chama.azurewebsites.net/)

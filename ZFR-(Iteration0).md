@@ -1,14 +1,14 @@
-###Introduction
+##Introduction
 This document defines the manner required for further development project. 
 ZFR focus on organize the management and infrastructure aspects without product supply.
-###Milestones
+##Milestones
 - Iteration0 - ZFR
 - Iteration1 - MVP
 - Iteration2 - MLS (Message and Lack in Stock)
 - Iteration3 - GRMP (Guest book, shift & bake Requests, Mail sending, and edit Personal information)
 - Iteration4 - GVBS (Guides and Volunteers & Bakers Shifts)  
 
-## [Issues Board](https://huboard.com/alonaya/Pina-Chama/#/milestones)
+## [_Issues Board_](https://huboard.com/alonaya/Pina-Chama/#/milestones)
 ## Product Backlog
 We estimated the time for each task by days (according to our assessment, there might be changes).  
 We divided the tasks into 1-4 iterations, and each iteration according to priorities.  
@@ -33,8 +33,10 @@ We divided the tasks into 1-4 iterations, and each iteration according to priori
 |16|View donor shift arrangement|4|3|4|easy|
 |17|View baker shift arrangement|4|4|4|easy|
 
-### [for more detailed product backlog in Hebrew](https://github.com/alonaya/Pina-Chama/raw/master/docs/ZFR-Backlog.docx)
+### [_for more detailed product backlog in Hebrew_](https://github.com/alonaya/Pina-Chama/raw/master/docs/ZFR-Backlog.docx)
 
-###Product Documentation
-[User Manual](../wiki/user-manual)  
-[Developer Guide](../wiki/Developers-Manual) 
+##Product Documentation
+[_User Manual_](../wiki/user-manual)  
+[_Developer Guide_](../wiki/Developers-Manual) 
+##Prototype
+[_Current Prototype Version_](http://pina-chama.azurewebsites.net/)

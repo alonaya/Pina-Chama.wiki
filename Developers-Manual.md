@@ -25,6 +25,7 @@ In the main directory, you will find the project's main web file.
 -	Bakers - all of the baker's web pages.
 -	CSS – all of the project's design files.
 -	IMG – all image files.
+-       JS - here you will find all the files that contain the logic.
 
 ####How to compile the project:  
 Using Azure – App Engine  

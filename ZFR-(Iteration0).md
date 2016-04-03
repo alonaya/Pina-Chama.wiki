@@ -8,7 +8,7 @@ ZFR focus on organize the management and infrastructure aspects without product 
 - Iteration3 - GRMP (Guest book, shift & bake Requests, Mail sending, and edit Personal information)
 - Iteration4 - GVBS (Guides and Volunteers & Bakers Shifts)  
 
-## [Issues Board](https://huboard.com/alonaya/Pina-Chama/)
+## [Issues Board](https://huboard.com/alonaya/Pina-Chama/#/milestones)
 ## Product Backlog
 We estimated the time for each task by days (according to our assessment, there might be changes).  
 We divided the tasks into 1-4 iterations, and each iteration according to priorities.  

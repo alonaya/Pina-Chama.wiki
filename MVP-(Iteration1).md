@@ -4,13 +4,13 @@
 ### Iteration Goals:
 | | Task \ Feature | Round | Inner priority | Evaluation | Difficulty |
 |:---:|:---|:---:|:---:|:---:|:---:|
-|1| Building the database | 1 | 1 | 4 | easy|
+|1| Initiate the Database | 1 | 1 | 4 | easy|
 |2| Registration | 1 | 2 | 5 | hard |
 |3| login | 1 | 3 | 5 | medium |
 |4| View donor's database | 1 | 4 | 2 | easy |
 ===
 ### Team members for this iteration
-- Building the database  - Alona Yagen
+- Initiate the Database  - Alona Yagen
 - Registration - Hila Ophek
 - login - Moran Asayag
 - View donor's database - Tom Matityahu

@@ -17,7 +17,7 @@ We divided the tasks into 1-4 iterations, and each iteration according to priori
 
 | |Task \ Feature|iteration|Inner priority|Evaluation|Difficulty|
 |:---:|:---|:---:|:---:|:---:|:---:|
-|1|Building the database|1|1|4|easy|
+|1|Initiate the database|1|1|4|easy|
 |2|Registration|1|2|5|hard|
 |3|login|1|3|5|medium|
 |4|View donor's database|1|4|2|easy|

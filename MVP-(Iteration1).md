@@ -1,7 +1,7 @@
 # Minimum Viable Product
 ###### _[MVP](../raw/master/docs/MVP.docx) - more detailed in hebrew_
 
-### Iteration Goals:
+## Iteration Goals:
 | | Task \ Feature | Round | Inner priority | Evaluation | Difficulty |
 |:---:|:---|:---:|:---:|:---:|:---:|
 |1| Initiate the Database | 1 | 1 | 4 | easy|
@@ -9,16 +9,18 @@
 |3| login | 1 | 3 | 5 | medium |
 |4| View donor's database | 1 | 4 | 2 | easy |
 ===
-### Team members for this iteration
+## Team members for this iteration
 - Initiate the Database  - Alona Yagen
 - Registration - Hila Ophek
 - login - Moran Asayag
 - View donor's database - Tom Matityahu
 
-### Task Status
+## Task Status
 ###### _Tasks table for this iteration_
 ###### • [_Tasks table_](https://github.com/alonaya/Pina-Chama/issues)
 ###### • [_Visual tasks board_](https://huboard.com/alonaya/Pina-Chama#/milestones)
 ###### Screenshot of the visual task board at the beginning of the iteration:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/Issue%20Board.png)  
+## Iteration Summary
+[_iteration1 - summary_](https://github.com/alonaya/Pina-Chama/blob/master/docs/iteration1-summary.docx)
 ### [_Planning Iteration2 - MLS_](https://github.com/alonaya/Pina-Chama/wiki/MLS-(Iteration2))

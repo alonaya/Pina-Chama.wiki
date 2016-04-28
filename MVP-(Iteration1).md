@@ -1,5 +1,5 @@
 # Minimum Viable Product
-###### _[MVP](../raw/master/docs/MVP.docx) - in hebrew_
+##### _[MVP](../raw/master/docs/MVP.docx) - more detailed in hebrew_
 
 ### Iteration Goals:
 | | Task \ Feature | Round | Inner priority | Evaluation | Difficulty |

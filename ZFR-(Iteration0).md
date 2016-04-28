@@ -21,10 +21,10 @@ We divided the tasks into 1-4 iterations, and each iteration according to priori
 |2|Registration|1|2|5|hard|
 |3|login|1|3|5|medium|
 |4|View donor's database|1|4|2|easy|
-|5|Add message\post message to website|2|1|3|easy|
-|6|View messages\posts|2|2|4|medium|
+|5|Add message\post message to website|2|1|3|medium|
+|6|View messages\posts|2|2|4|easy|
 |7|Delete messages\posts|2|3|2|easy|
-|8|Edit\Update missing stock|2|4|5|medium|
+|8|Edit\Update missing stock|2|4|5|hard|
 |9|Guest book|3|1|4|medium|
 |10|Request shift|3|2|3|easy|
 |11|Request to provide a cake|3|3|3|easy|

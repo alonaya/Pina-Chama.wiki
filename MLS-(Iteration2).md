@@ -20,4 +20,5 @@
 ###### • [_Tasks table_](https://github.com/alonaya/Pina-Chama/issues)
 ###### • [_Visual tasks board_](https://huboard.com/alonaya/Pina-Chama#/milestones)
 ###### Screenshot of the visual task board at the beginning of the iteration:
-![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/Issue%20Board2.png)
+![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/Issue%20Board2.png)  
+### [_Planning Iteration3 - GRMP_](https://github.com/alonaya/Pina-Chama/wiki/GRMP-(Iteration3))

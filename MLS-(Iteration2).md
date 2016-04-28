@@ -1,5 +1,5 @@
 #MLS - Message and Lack in Stock
-###### _[MLS](../raw/master/docs/MLS.docx) - in hebrew_
+##### _[MLS](../raw/master/docs/MLS.docx) - more detailed in hebrew_
 
 ### Iteration Goals:
 | | Task \ Feature | Round | Inner priority | Evaluation | Difficulty |

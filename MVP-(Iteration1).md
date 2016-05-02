@@ -24,5 +24,5 @@
 ###### Screenshot of the visual task board at the ending of the iteration:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-MVP-Done.png)   
 ## Iteration Summary
-[_iteration1 - summary_](https://github.com/alonaya/Pina-Chama/blob/master/docs/iteration1-summary.docx)
+[_iteration1 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration1-summary.docx)
 ### [_Planning Iteration2 - MLS_](https://github.com/alonaya/Pina-Chama/wiki/MLS-(Iteration2))

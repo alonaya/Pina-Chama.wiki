@@ -13,3 +13,4 @@
  - [User Manual](User-Manual)
  - [Developers Manual](Developers-Manual)
 - [Team](Team)
+- [Team assignments division](Team-assignments-division)

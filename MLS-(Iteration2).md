@@ -10,11 +10,9 @@
 |3| Delete messages\posts | 2 | 3 | 2 | easy |
 |4| Edit\Update missing stock | 2 | 4 | 5 | hard |
 ===
-## Team members for this iteration
-- Add message\post message to website  - Alona Yagen
-- View messages\posts - Hila Ophek
-- Delete messages\posts - Moran Asayag
-- Edit\Update missing stock - Tom Matityahu
+## Team assignments division 
+our assignments division appears in our wiki page:
+[Team assignments division](https://github.com/alonaya/Pina-Chama/wiki/Team-assignments-division)
 
 ## Task Status
 ###### _Tasks table for this iteration_

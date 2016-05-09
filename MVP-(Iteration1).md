@@ -1,7 +1,7 @@
 # Minimum Viable Product
 ###### _[MVP](../raw/master/docs/MVP.docx) - more details in hebrew_
-## Test Section
-###### _[Testing](../raw/master/docs/test-section.docx) - in hebrew_
+## Testing
+###### _[Testing document](../raw/master/docs/test-section.docx) - in hebrew_
 ## Iteration Goals:
 | | Task \ Feature | Round | Inner priority | Evaluation | Difficulty |
 |:---:|:---|:---:|:---:|:---:|:---:|

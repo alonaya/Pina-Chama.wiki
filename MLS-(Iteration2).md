@@ -21,7 +21,11 @@ our assignments division appears in our wiki page:
 ###### Screenshot of the visual task board at the beginning of the iteration:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/Issue%20Board2.png) 
 ###### Screenshot of the visual task board at the ending of the iteration:
-![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-MLS-Done.png)
+![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-MLS-Done.png)  
+##Diagrams required for this round
+- [_Sequence Diagrams - Publishing a new message_](https://github.com/alonaya/Pina-Chama/wiki/SDS#1---publishing-a-new-message)
+- [_Sequence Diagrams - Update Lack in stock_](https://github.com/alonaya/Pina-Chama/wiki/SDS#2---update-lack-in-stock)  
+
 ## Iteration Summary
 [_iteration2 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration2-summary.docx) 
 ### [_Planning Iteration3 - GRMP_](https://github.com/alonaya/Pina-Chama/wiki/GRMP-(Iteration3))

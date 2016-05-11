@@ -1,4 +1,4 @@
- Guest book, shift & bake Requests, Mail sending, and edit Personal information
+###Guest book, shift & bake Requests, Mail sending, and edit Personal information
 ###### _[GRMP](../raw/master/docs/GRMP.docx) - more detailed in hebrew_
 ## Testing
 ###### _[Testing document](../raw/master/docs/test-section3.docx) - in hebrew_

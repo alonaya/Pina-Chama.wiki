@@ -12,3 +12,6 @@
 |5| Personal information including 'active'\'inactive' | 3 | 5 | 3 | medium |
 ===
 
+## Team assignments division 
+our assignments division appears in our wiki page:
+[Team assignments division](https://github.com/alonaya/Pina-Chama/wiki/Team-assignments-division)

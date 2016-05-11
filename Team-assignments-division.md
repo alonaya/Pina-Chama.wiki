@@ -19,4 +19,13 @@ In each part we divided the work between us:
 - To0oM is responsible for the visual part and deletetion of messages.  
 - hilaop is responsible for adding messages to the databse and the ability to view messages (for all users).   
 - moranas is responsible for the visual part and deletion of items in stock.  
-- alonaya is responsible for adding, editing and viewing missing items in stock.  
+- alonaya is responsible for adding, editing and viewing missing items in stock. 
+ 
+## Iteration 3:
+| | Task \ Feature | Team memmber | Difficulty |
+|:---:|:---|:---:|:---:|:---:|:---:|
+|1| Guest book |  | medium |
+|2| Request shift |  | easy |
+|3| Request to provide a cake | | easy |
+|4| Send email | | easy |
+|5| Personal information including 'active'\'inactive' |  | medium |

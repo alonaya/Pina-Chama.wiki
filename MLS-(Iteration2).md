@@ -25,6 +25,12 @@ our assignments division appears in our wiki page:
 ##Diagrams required for this round
 - [_Sequence Diagrams - Publishing a new message_](https://github.com/alonaya/Pina-Chama/wiki/SDS#1---publishing-a-new-message)
 - [_Sequence Diagrams - Update Lack in stock_](https://github.com/alonaya/Pina-Chama/wiki/SDS#2---update-lack-in-stock)  
+  
+## Code Review
+- hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
+- To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
+- moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
+- alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues)  
 
 ## Iteration Summary
 [_iteration2 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration2-summary.docx) 

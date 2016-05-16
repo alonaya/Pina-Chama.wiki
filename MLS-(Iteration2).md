@@ -29,7 +29,7 @@ our assignments division appears in our wiki page:
 ## Code Review
 - hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
 - To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
-- moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
+- moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues/35)
 - alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/36)  
 
 ## Iteration Summary

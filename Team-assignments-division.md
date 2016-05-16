@@ -24,8 +24,17 @@ In each part we divided the work between us:
 ## Iteration 3:
 | | Task \ Feature | Team memmber | Difficulty |
 |:---:|:---|:---:|:---:|:---:|:---:|
-|1| Guest book |  | medium |
-|2| Request shift |  | easy |
-|3| Request to provide a cake | | easy |
-|4| Send email | | easy |
-|5| Personal information including 'active'\'inactive' |  | medium |
+|1| Guest book | hilaop | medium |
+|2| Request shift | To0oM | easy |
+|3| Request to provide a cake | To0oM | easy |
+|4| Send email | moranas | medium |
+|5| Personal information including 'active'\'inactive' | alonaya | medium |
+
+We divided the assignments to each of us. 
+- To0oM is responsible for the request shift and request to provide a cake. 
+- hilaop is responsible for the Guest book: adding posts to the databse and the ability to view posts (for all users).   
+- moranas is responsible for sending email to each donor and the ability to send a mail to all the donors.  
+- alonaya is responsible for tha part of update personal information including 'active'\'inactive'.  
+
+*In addition, each part includes the visual part, each of us is responsible for the suitable visual part.
+ 

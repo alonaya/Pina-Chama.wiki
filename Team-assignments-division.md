@@ -34,7 +34,7 @@ We divided the assignments to each of us.
 - To0oM is responsible for the request shift and request to provide a cake. 
 - hilaop is responsible for the Guest book: adding posts to the databse and the ability to view posts (for all users).   
 - moranas is responsible for sending email to each donor and the ability to send a mail to all the donors.  
-- alonaya is responsible for tha part of update personal information including 'active'\'inactive'.  
+- alonaya is responsible for the part of update personal information including 'active'\'inactive'.  
 
 *In addition, each part includes the visual part, each of us is responsible for the suitable visual part.
  

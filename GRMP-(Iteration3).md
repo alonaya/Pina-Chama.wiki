@@ -8,8 +8,8 @@
 |1| Guest book | 3 | 1 | 4 | medium |
 |2| Request shift | 3 | 2 | 3 | easy |
 |3| Request to provide a cake | 3 | 3 | 3 | easy |
-|4| Send email | 3 | 4 | 4 | easy |
-|5| Personal information including 'active'\'inactive' | 3 | 5 | 3 | medium |
+|4| Send email | 3 | 4 | 4 | medium |
+|5| Personal information including 'active'\'inactive' | 3 | 5 | 4 | medium |
 ===
 
 ## Team assignments division 

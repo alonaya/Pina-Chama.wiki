@@ -27,7 +27,7 @@ our assignments division appears in our wiki page:
 - [_Sequence Diagrams - Update Lack in stock_](https://github.com/alonaya/Pina-Chama/wiki/SDS#2---update-lack-in-stock)  
   
 ## Code Review
-- hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
+- hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues/38)
 - To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
 - moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues/35)
 - alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/36)  

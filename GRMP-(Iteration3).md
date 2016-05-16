@@ -5,11 +5,11 @@
 ## Iteration Goals:
 | | Task \ Feature | Round | Inner priority | Evaluation | Difficulty |
 |:---:|:---|:---:|:---:|:---:|:---:|
-|1| Guest book | 3 | 1 | 5 | medium |
-|2| Request shift | 3 | 2 | 3 | easy |
-|3| Request to provide a cake | 3 | 3 | 3 | easy |
+|1| Guest book | 3 | 1 | 4 | medium |
+|2| Request shift | 3 | 2 | 2 | easy |
+|3| Request to provide a cake | 3 | 3 | 2 | easy |
 |4| Send email | 3 | 4 | 4 | medium |
-|5| Personal information including 'active'\'inactive' | 3 | 5 | 4 | medium |
+|5| Personal information including 'active'\'inactive' | 3 | 5 | 3 | medium |
 ===
 
 ## Team assignments division 

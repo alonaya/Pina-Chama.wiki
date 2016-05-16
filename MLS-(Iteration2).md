@@ -30,7 +30,7 @@ our assignments division appears in our wiki page:
 - hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
 - To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
 - moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues)
-- alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues)  
+- alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/36)  
 
 ## Iteration Summary
 [_iteration2 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration2-summary.docx) 

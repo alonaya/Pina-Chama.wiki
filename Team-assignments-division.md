@@ -36,5 +36,13 @@ We divided the assignments to each of us.
 - moranas is responsible for sending email to each donor and the ability to send a mail to all the donors.  
 - alonaya is responsible for the part of update personal information including 'active'\'inactive'.  
 
-*In addition, each part includes the visual part, each of us is responsible for the suitable visual part.
+*In addition, each part includes the visual part, each of us is responsible for the suitable visual part.  
+## Iteration 4:
+| | Task \ Feature | Team memmber | Difficulty |
+|:---:|:---|:---:|:---:|:---:|:---:|
+|1| Web Security | | hard |
+|2| Add and View donor shift arrangement | | medium |
+|3| Add  and View baker shift arrangement  | | medium |
+|4| View guides for operating various machines | | medium |
+|5| Edit \ Update machine guides  | | hard |
  

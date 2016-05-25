@@ -11,3 +11,12 @@ Guides and Volunteers & Bakers Shifts
 |4| View guides for operating various machines | 4 | 4 | 5 | medium |
 |5| Edit \ Update machine guides | 4 | 5 | 7 | hard |
 ===
+## Team assignments division 
+our assignments division appears in our wiki page:
+[Team assignments division](https://github.com/alonaya/Pina-Chama/wiki/Team-assignments-division)
+## Task Status
+###### _Tasks table for this iteration_
+###### • [_Tasks table_](https://github.com/alonaya/Pina-Chama/issues)
+###### • [_Visual tasks board_](https://huboard.com/alonaya/Pina-Chama#/milestones)
+###### Screenshot of the visual task board at the beginning of the iteration:
+![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/Issue%20Board4.png) 

@@ -24,6 +24,7 @@ Please visit our wiki for furthur project info:
 [![Alona](https://avatars0.githubusercontent.com/u/17547564?v=3&s=80)](https://github.com/alonaya)
 [![Tom](https://avatars3.githubusercontent.com/u/17547447?v=3&s=80)](https://github.com/To0oM)
 [![Moran](https://avatars2.githubusercontent.com/u/17547605?v=3&s=80)](https://github.com/moranas)
+## [Team assignments division](https://github.com/alonaya/Pina-Chama/wiki/Team-assignments-division) 
 
 ### Project Documents
 - [Project Idea](../raw/master/docs/idea.pdf) ([Presentation](../raw/master/docs/presentation.pptx))

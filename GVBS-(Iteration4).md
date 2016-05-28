@@ -9,7 +9,7 @@ Guides and Volunteers & Bakers Shifts
 |2| Add and View donor shift arrangement | 4 | 2 | 4 | medium |
 |3| Add and View baker shift arrangement | 4 | 3 | 4 | medium  |
 |4| View guides for operating various machines | 4 | 4 | 5 | medium |
-|5| Edit \ Update machine guides | 4 | 5 | 7 | hard |
+|5| Edit \ Update machine guides | 4 | 5 | 6 | hard |
 ===
 ## Team assignments division 
 our assignments division appears in our wiki page:

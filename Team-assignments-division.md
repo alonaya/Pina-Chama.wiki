@@ -1,4 +1,7 @@
 ## Team iterations assignments division
+In this page we included a detailed distribution for the various iterations's assignments, for each team member, who responsible for what.
+At the end of each iteration (starting at the end of iteration 1), we deeply tested the next iteration assignments's,
+we carried out a precise division for each team member and decided to write it down in this page in an organized and clear way.
 ## Iteration 2:
 | | Task \ Feature | Team memmber | Difficulty |
 |:---:|:---|:---:|:---:|:---:|:---:|

@@ -21,4 +21,18 @@ our assignments division appears in our wiki page:
 ###### • [_Visual tasks board_](https://huboard.com/alonaya/Pina-Chama#/milestones)
 ###### Screenshot of the visual task board at the beginning of the iteration:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/Issue%20Board3.png) 
+###### Screenshot of the visual task board at the ending of the iteration:
+![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-GRMP-Done.png)  
+##Diagrams required for this round
+- [_Sequence Diagrams - Publishing a new message_](https://github.com/alonaya/Pina-Chama/wiki/SDS#1---publishing-a-new-message)
+- [_Sequence Diagrams - Update Lack in stock_](https://github.com/alonaya/Pina-Chama/wiki/SDS#2---update-lack-in-stock)  
+  
+## Code Review
+- hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
+- To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
+- moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
+- alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)  
+
+## Iteration Summary
+[_iteration3 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration3-summary.docx) 
 ### [_Planning Iteration4 - GVBS_](https://github.com/alonaya/Pina-Chama/wiki/GVBS-(Iteration4))

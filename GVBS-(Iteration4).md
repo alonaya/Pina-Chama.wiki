@@ -28,3 +28,6 @@ our assignments division appears in our wiki page:
 - To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
 - moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
 - alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)  
+
+## Iteration Summary
+[_iteration4 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration4-summary.docx) 

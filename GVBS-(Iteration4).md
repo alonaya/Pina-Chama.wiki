@@ -22,4 +22,9 @@ our assignments division appears in our wiki page:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/Issue%20Board4.png) 
 ###### Screenshot of the visual task board at the ending of the iteration:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-GVBS-Done.png)  
-  
+
+## Code Review
+- hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
+- To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
+- moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
+- alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)  

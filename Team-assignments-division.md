@@ -43,9 +43,14 @@ We divided the assignments to each of us.
 ## Iteration 4:
 | | Task \ Feature | Team memmber | Difficulty |
 |:---:|:---|:---:|:---:|:---:|:---:|
-|1| Web Security | | hard |
-|2| Add and View donor shift arrangement | | medium |
-|3| Add  and View baker shift arrangement  | | medium |
-|4| View guides for operating various machines | | medium |
-|5| Edit \ Update machine guides  | | hard |
- 
+|1| Web Security | To0oM | hard |
+|2| Add and View volunteer shift arrangement | hilaop | medium |
+|3| Add  and View baker shift arrangement  | hilaop | medium |
+|4| View guides for operating various machines | moranas | medium |
+|5| Edit \ Update machine guides  | aloanya | hard |  
+
+We divided the assignments to each of us. 
+- To0oM is responsible for the security of our website. 
+- hilaop is responsible for adding volunteer and baker shift arrangement and view.   
+- moranas is responsible for displying the guides for operating various machines.  
+- alonaya is responsible for edit and update machine guides.

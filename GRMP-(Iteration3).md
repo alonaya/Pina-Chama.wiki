@@ -25,10 +25,10 @@ our assignments division appears in our wiki page:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-GRMP-Done.png)  
   
 ## Code Review
-- hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
-- To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
-- moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)
-- alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/)  
+- hilaop - [_issue_](https://github.com/alonaya/Pina-Chama/issues/42)
+- To0oM - [_issue_](https://github.com/alonaya/Pina-Chama/issues/43)
+- moranas - [_issue_](https://github.com/alonaya/Pina-Chama/issues/41)
+- alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/40)  
 
 ## Iteration Summary
 [_iteration3 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration3-summary.docx) 

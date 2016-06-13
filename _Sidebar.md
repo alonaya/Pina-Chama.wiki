@@ -14,3 +14,4 @@
  - [Developers Manual](Developers-Manual)
 - [Team](Team)
 - [Team assignments division](Team-assignments-division)
+- [Project Summary](Project-Summary)

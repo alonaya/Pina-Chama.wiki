@@ -31,3 +31,4 @@ our assignments division appears in our wiki page:
 
 ## Iteration Summary
 [_iteration4 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration4-summary.docx) 
+### [_Project Summary_](https://github.com/alonaya/Pina-Chama/wiki/project-summary)

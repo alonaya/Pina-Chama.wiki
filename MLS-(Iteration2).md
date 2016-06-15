@@ -10,6 +10,14 @@
 |3| Delete messages\posts | 2 | 3 | 2 | easy |
 |4| Edit\Update missing stock | 2 | 4 | 5 | hard |
 ===
+## Tasks completion status
+- Add message\post message to website – 2 points
+- View messages\posts – 1 points
+- Delete messages\posts – 1points
+- Edit\Update missing stock – 3 points  
+
+All of the tasks were completed entirely - 7 points.
+
 ## Team assignments division 
 our assignments division appears in our wiki page:
 [Team assignments division](https://github.com/alonaya/Pina-Chama/wiki/Team-assignments-division)

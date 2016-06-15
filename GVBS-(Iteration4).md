@@ -19,7 +19,10 @@ Guides and Volunteers & Bakers Shifts
 - Edit \ Update machine guides – 3 points  
 
 All of the tasks were completed entirely, except for the task - Edit \ Update machine guides that was changed by the client.  
-Total – 12 points. Complete - 9 points (3 points for the task that was cancled by the client).
+In addition, we finished the task that was partly done in the previous itteration – 1 point.  
+Moreover, we added two new pages: 'about us' and 'contacts', in addition we added the posibility to download the users details table to excel as requested by the client.  
+Total – 12 points. Complete - 10 points (3 points for the task that was cancled by the client).  
+ 
 
 ## Team assignments division 
 our assignments division appears in our wiki page:

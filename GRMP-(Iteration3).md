@@ -11,6 +11,15 @@
 |4| Send email | 3 | 4 | 4 | medium |
 |5| Personal information including 'active'\'inactive' | 3 | 5 | 3 | medium |
 ===
+## Tasks completion status
+- Guest book – 2 points
+- Request shift – 1 points
+- Request to provide a cakes – 1points 
+- Send email – 2 points
+- Personal information including 'active'\'inactive' – 2 points 
+ 
+All of the tasks were completed entirely except for the mail, which was not entirely done due to client request of changes regarding the previous round.  
+Total – 7 points. Complete - 6 points.
 
 ## Team assignments division 
 our assignments division appears in our wiki page:

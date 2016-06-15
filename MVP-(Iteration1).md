@@ -10,6 +10,14 @@
 |3| login | 1 | 3 | 5 | medium |
 |4| View donor's database | 1 | 4 | 2 | easy |
 ===
+## Tasks completion status 
+- Initiate the Database – 1 points
+- Registration – 3 points
+- Login – 2 points
+- View donor's database – 1 points  
+
+All of the tasks were entirely completed - 7 points.
+
 ## Team members for this iteration
 - Initiate the Database  - Alona Yagen
 - Registration - Hila Ophek

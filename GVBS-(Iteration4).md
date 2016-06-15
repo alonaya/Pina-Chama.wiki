@@ -11,6 +11,16 @@ Guides and Volunteers & Bakers Shifts
 |4| View guides for operating various machines | 4 | 4 | 5 | medium |
 |5| Edit \ Update machine guides | 4 | 5 | 6 | hard |
 ===
+## Tasks completion status
+- Web Security – 3 points
+- Add and View donor shift arrangement – 2 points
+- Add and View baker shift arrangement – 2 points
+- View guides for operating various machines – 2 points
+- Edit \ Update machine guides – 3 points  
+
+All of the tasks were completed entirely, except for the task - Edit \ Update machine guides that was changed by the client.  
+Total – 12 points. Complete - 9 points (3 points for the task that was cancled by the client).
+
 ## Team assignments division 
 our assignments division appears in our wiki page:
 [Team assignments division](https://github.com/alonaya/Pina-Chama/wiki/Team-assignments-division)

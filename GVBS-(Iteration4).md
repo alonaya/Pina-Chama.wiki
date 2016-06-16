@@ -43,5 +43,7 @@ our assignments division appears in our wiki page:
 - alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/45)  
 
 ## Iteration Summary
-[_iteration4 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration4-summary.docx) - this document contains iteration 4 - planning vs execution, implementing issues studied in the course, issues to conserve from the round and the project, and a short summary about the project - in Hebrew
+[_iteration4 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration4-summary.docx) - this document contains iteration 4 - planning vs execution, implementing issues studied in the course, issues to conserve from the round and the project, and a short summary about the project - in Hebrew  
+ 
+####More details and extensive summary about the project you can find here:
 ### [_Project Summary_](https://github.com/alonaya/Pina-Chama/wiki/project-summary)

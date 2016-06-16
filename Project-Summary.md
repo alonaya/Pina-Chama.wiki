@@ -26,6 +26,15 @@ Another challenge we had to face was the workload, most of our time this semeste
 We sat many hours on various parts of the project in order to make the most of it and to provide our customer a perfect product.  
 
 Another significant challenge we have had was using Git. At first, we had trouble figuring out the easiest and safest way to act in order to save time with merges without running over the other team member's code. 
+##Project reflection 
+- Teamwork: We have learned throughout the project that a unified team, which helps each other and has full cooperation, helps maximize productivity and helps to overcome obstacles.
+- Schedule management: Throughout the project, we learned about the meaning and importance of managing time for maximum success. It was challenging at first, but throughout the project, we have improved the management of time.
+- Client side: Good communication with the customer is very important and contributes to the project's success. We learned the importance for extensive detail of things, matching expectations, and maintaining constant contact with the customer.  
+ 
+Overall, we felt that the course helps a lot in software development scenarios. The course was very organized and gave a taste of all subjects. 
+We ended up with a working project and in the best way we could imagine. 
+We are very pleased to provide the project to the organization – Pina Chama and wish for them to be happy with the final product.   
+We hope the product will be of great use to them and help them improve the volunteering system in the organization.
 
 ##Final Presentation  
 ##### _[Presentation](../raw/master/docs/presentation.pptx)_  

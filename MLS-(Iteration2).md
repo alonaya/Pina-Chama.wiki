@@ -41,5 +41,5 @@ our assignments division appears in our wiki page:
 - alonaya - [_issue_](https://github.com/alonaya/Pina-Chama/issues/36)  
 
 ## Iteration Summary
-[_iteration2 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration2-summary.docx) 
+[_iteration2 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration2-summary.docx) - this document contains iteration 2 - planning vs execution, implementing issues studied in the course, issues to conserve and to improve from the round - in Hebrew
 ### [_Planning Iteration3 - GRMP_](https://github.com/alonaya/Pina-Chama/wiki/GRMP-(Iteration3))

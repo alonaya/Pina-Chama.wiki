@@ -33,5 +33,5 @@ All of the tasks were entirely completed - 7 points.
 ###### Screenshot of the visual task board at the ending of the iteration:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-MVP-Done.png)   
 ## Iteration Summary
-[_iteration1 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration1-summary.docx)
+[_iteration1 - summary_](https://github.com/alonaya/Pina-Chama/raw/master/docs/iteration1-summary.docx) -  this document contains iteration 1 - planning vs execution, implementing issues studied in the course, issues to conserve and to improve from the round - in Hebrew
 ### [_Planning Iteration2 - MLS_](https://github.com/alonaya/Pina-Chama/wiki/MLS-(Iteration2))

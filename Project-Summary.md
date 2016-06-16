@@ -18,5 +18,14 @@ In the next rounds, we learned from our mistakes, we planned each iteration thor
 
 We planned the schedule of the rounds to end a week before the deadline in order to have time for finish ups, tests and corrections if necessary. The ranking of the tasks (easy/medium/hard) helped us a lot in the division of the tasks between us. At first, our time scheduling was not perfect but as the project moved forward, we have improved the assessment of times. 
 
+##Difficulties and coping
+During the project, we faced some difficulties and challenges we did not anticipate. We learned new programming languages and different environments and encountered a lack of knowledge. There were serious problems in lack of knowledge that took us days to figure out and solve. We dealt with some difficult bugs we had to solve, but we did not give up until we solved them.  
+
+When we hit a dead-end with problems, we consulted with teacher assistant who knew how to direct us and help us solve the problem. We learned new things that we were not aware of their importance, such as the importance of information security.
+Another challenge we had to face was the workload, most of our time this semester was devoted to this course. 
+We sat many hours on various parts of the project in order to make the most of it and to provide our customer a perfect product.  
+
+Another significant challenge we have had was using Git. At first, we had trouble figuring out the easiest and safest way to act in order to save time with merges without running over the other team member's code. 
+
 ##Final Presentation  
 ##### _[Presentation](../raw/master/docs/presentation.pptx)_  

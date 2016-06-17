@@ -36,5 +36,8 @@ We ended up with a working project and in the best way we could imagine.
 We are very pleased to provide the project to the organization – Pina Chama and wish for them to be happy with the final product.   
 We hope the product will be of great use to them and help them improve the volunteering system in the organization.
 
+##Wiki updates
+- [User Manual](https://github.com/alonaya/Pina-Chama/wiki/User-Manual)  
+
 ##Final Presentation  
 ##### _[Presentation](../raw/master/docs/presentation.pptx)_  

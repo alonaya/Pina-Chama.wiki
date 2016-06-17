@@ -53,13 +53,13 @@ A user can connect to the system if s/he has signed in or registered, by filling
 * Bakers shift arrangement page – where the bakers will be able to view existing shifts, find out where help is required, and offer assistance.
 * Guestbook page - where they can view the guestbook, experiences and good words about the organization and its volunteers.
 
-####3.	Bakery: 
+####4.	Bakery: 
 * Home page - where the Bakers will be able to view messages from the Managers and the corner - “About our day…". 
 * Guidance page - where they can view guidelines from the managers. 
 * Lack in stock page - missing products should be listed here (sent directly to the managers for shopping).
 * Guestbook page - where they can view the guestbook, experiences and good words about the organization and its volunteers.
 
-####4.	Guests:
+####5.	Guests:
 * Home age - where guests can view the messages / acknowledgements published by the Managers, and view the corner - “About our day…".
 * Guestbook page - where they can add messages and view the guest book, experiences and good words about the organization and its volunteers.
 * Contributions page - which will link to the donations.

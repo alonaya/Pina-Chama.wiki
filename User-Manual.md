@@ -30,7 +30,7 @@ Register and browse happily!
 The system will divide according to the type of users: Managers, Volunteers, Bakers and Guests. 
 
 ####Login and Registration: 
-A user can connect to the system if s/he has signed in or registered, by filling in personal details: username, password, full name, ID, user type (manager / volunteer / baker / guest), telephone, email and address. If registered as manager - for security reasons it is required to enter the authentication number (key).
+A user can connect to the system if s/he has signed in or registered, by filling in personal details: username, password, full name, ID, user type (manager / volunteer / bakery / baker / guest), telephone, email and address. If registered as manager - for security reasons it is required to enter the authentication number (key).
 
 ####After logging in, the user is redirected to the suitable page: 
 ####1.	Managers: 
@@ -50,9 +50,13 @@ A user can connect to the system if s/he has signed in or registered, by filling
 
 ####3.	Bakers: 
 * Home page - where the Bakers will be able to view messages from the Managers and the corner - “About our day…". 
+* Bakers shift arrangement page – where the bakers will be able to view existing shifts, find out where help is required, and offer assistance.
+* Guestbook page - where they can view the guestbook, experiences and good words about the organization and its volunteers.
+
+####3.	Bakery: 
+* Home page - where the Bakers will be able to view messages from the Managers and the corner - “About our day…". 
 * Guidance page - where they can view guidelines from the managers. 
 * Lack in stock page - missing products should be listed here (sent directly to the managers for shopping).
-* Volunteer shift arrangement page – where the bakers will be able to view existing shifts, find out where help is required, and offer assistance.
 * Guestbook page - where they can view the guestbook, experiences and good words about the organization and its volunteers.
 
 ####4.	Guests:

@@ -41,4 +41,4 @@ Please visit our wiki for furthur project info:
 - [Iteration 4 - GVBS](../wiki/GVBS-(Iteration4))
 
 ### [Project Summary](../wiki/Project-Summary)
-### [Final Presentation](../raw/master/docs/presentation.pptx) 
+### [Final Presentation](https://github.com/alonaya/Pina-Chama/raw/master/docs/finalPresentation.pptx) 

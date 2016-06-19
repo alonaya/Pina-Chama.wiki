@@ -40,4 +40,4 @@ We hope the product will be of great use to them and help them improve the volun
 - [User Manual](https://github.com/alonaya/Pina-Chama/wiki/User-Manual)  
 
 ##Final Presentation  
-##### _[Presentation](../raw/master/docs/presentation.pptx)_  
+##### _[Presentation](../raw/master/docs/finalPresentation.pptx)_  

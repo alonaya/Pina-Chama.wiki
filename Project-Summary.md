@@ -37,7 +37,12 @@ We are very pleased to provide the project to the organization – Pina Chama an
 We hope the product will be of great use to them and help them improve the volunteering system in the organization.
 
 ##Wiki updates
-- [User Manual](https://github.com/alonaya/Pina-Chama/wiki/User-Manual)  
+- [User Manual](https://github.com/alonaya/Pina-Chama/wiki/User-Manual) – edit and general updates  
+   •	Update the types of users since we added a user - volunteer at the bakery  
+   •	Update guides format – video guides instead of visual guides  
+   •	Update out of stock – additional options (edit and delete products)  
+   •	Q&A – add frequently asked questions and answers + link to this page  
+
 
 #### Screenshot of the visual task board at the ending of the project:
 ![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-project-Done.png)  

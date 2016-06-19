@@ -79,6 +79,10 @@ Yes, but now we do not have a portable app, so you can access it through your br
 ####4.	Can I remove myself from the donors list? 
 No, but you can mark yourself as not active. Under “private information”, you can switch from “active” to “inactive”. You will then be considered as if you are not in the database – you will not be contacted, will not be sent emails, etc. Anytime you wish to return to the donors database you can do so, without the need to re-register.
 
+#### Update Q&A
+We have added a Q&A page to the website, we developed the questions and answers we started here, and we have added additional Q&A's as the project proceeded.  
+You can view the page [here](https://github.com/alonaya/Pina-Chama/raw/master/docs/QandA.docx) and at the website. 
+
 ####Credibility: 
 If you try to log on with a user name that does not exist, the server will return an error indicating the user does not exist, and you have to register or enter an existing user name.
 If the user enters an email address that is not valid, the application will report that the address is not valid.  

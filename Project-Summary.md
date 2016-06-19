@@ -39,5 +39,8 @@ We hope the product will be of great use to them and help them improve the volun
 ##Wiki updates
 - [User Manual](https://github.com/alonaya/Pina-Chama/wiki/User-Manual)  
 
+#### Screenshot of the visual task board at the ending of the project:
+![screenshots of the visual task board](https://github.com/alonaya/Pina-Chama/blob/master/docs/IssueBoard-project-Done.png)  
+
 ##Final Presentation  
 ##### _[Presentation](../raw/master/docs/finalPresentation.pptx)_  

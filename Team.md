@@ -4,7 +4,7 @@
 - [hilaop](https://github.com/hilaop) Hila
 - [alonaya](https://github.com/alonaya) Alona
 - [To0oM](https://github.com/To0oM) Tom
-- [moranas](https://github.com/moranas) Moran
+- [moranadler](https://github.com/moranadler) Moran
 
 ## Team Diversity 
 We are 3 women and 1 man.  
